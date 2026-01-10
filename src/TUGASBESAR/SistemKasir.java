@@ -74,7 +74,6 @@ public class SistemKasir {
         System.out.println("\n" + "=".repeat(60));
         System.out.println("║                                                          ║");
         System.out.println("║          SISTEM KASIR TOKO SERBAGUNA                     ║");
-        System.out.println("║              UNIVERSITAS INFORMATIKA                     ║");
         System.out.println("║                                                          ║");
         System.out.println("=".repeat(60));
     }
@@ -841,4 +840,5 @@ public class SistemKasir {
         SistemKasir sistem = new SistemKasir();
         sistem.jalankan();
     }
+
 }
